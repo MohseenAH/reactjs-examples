@@ -92,5 +92,3 @@ Below is the exact learning sequence I followed, from fundamentals to advanced:
 - Keep all examples clean, simple, and lightweight
 
 ---
-
-## 📂 Repository Structure
